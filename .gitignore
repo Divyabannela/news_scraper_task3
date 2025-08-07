@@ -1,0 +1,13 @@
+
+#### `.gitignore`
+
+```gitignore
+# Ignore scraped output
+headlines.txt
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
